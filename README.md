@@ -2,9 +2,7 @@
 
 This project creates a dylib crate `double_driver.dll` and a binary crate `double_main.exe` that depends on it.
 
-The build uses the [winresource crate][^1] to set some version info on the .dll and .exe file
-
-[^1]: https://crates.io/crates/winresource
+The build uses the [winresource crate](https://crates.io/crates/winresource) to set some version info on the .dll and .exe file
 
 ## Expected behavior
 
